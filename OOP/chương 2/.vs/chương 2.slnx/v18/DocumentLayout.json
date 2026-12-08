@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OOP\\ch\u01B0\u01A1ng 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2310AB7-6F56-46C7-8153-18FD1F2751F5}|b\u00E0i 3\\b\u00E0i 3.csproj|d:\\oop\\ch\u01B0\u01A1ng 2\\b\u00E0i 3\\qlnhan_vien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2310AB7-6F56-46C7-8153-18FD1F2751F5}|b\u00E0i 3\\b\u00E0i 3.csproj|solutionrelative:b\u00E0i 3\\qlnhan_vien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7EA925F6-5001-4490-9243-4F2E34853907}|b\u00E0i 2\\b\u00E0i 2.csproj|d:\\oop\\ch\u01B0\u01A1ng 2\\b\u00E0i 2\\qlsinh_vien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7EA925F6-5001-4490-9243-4F2E34853907}|b\u00E0i 2\\b\u00E0i 2.csproj|solutionrelative:b\u00E0i 2\\qlsinh_vien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1923762-1361-4EC2-B5EE-95355055BDC7}|b\u00E0i 1\\b\u00E0i 1.csproj|d:\\oop\\ch\u01B0\u01A1ng 2\\b\u00E0i 1\\qldiem_danh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1923762-1361-4EC2-B5EE-95355055BDC7}|b\u00E0i 1\\b\u00E0i 1.csproj|solutionrelative:b\u00E0i 1\\qldiem_danh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QLNHAN_VIEN.cs",
+              "DocumentMoniker": "D:\\OOP\\ch\u01B0\u01A1ng 2\\b\u00E0i 3\\QLNHAN_VIEN.cs",
+              "RelativeDocumentMoniker": "b\u00E0i 3\\QLNHAN_VIEN.cs",
+              "ToolTip": "D:\\OOP\\ch\u01B0\u01A1ng 2\\b\u00E0i 3\\QLNHAN_VIEN.cs",
+              "RelativeToolTip": "b\u00E0i 3\\QLNHAN_VIEN.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T06:25:21.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QLSINH_VIEN.cs",
+              "DocumentMoniker": "D:\\OOP\\ch\u01B0\u01A1ng 2\\b\u00E0i 2\\QLSINH_VIEN.cs",
+              "RelativeDocumentMoniker": "b\u00E0i 2\\QLSINH_VIEN.cs",
+              "ToolTip": "D:\\OOP\\ch\u01B0\u01A1ng 2\\b\u00E0i 2\\QLSINH_VIEN.cs",
+              "RelativeToolTip": "b\u00E0i 2\\QLSINH_VIEN.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAwCoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T06:25:11.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QLDIEM_DANH.cs",
+              "DocumentMoniker": "D:\\OOP\\ch\u01B0\u01A1ng 2\\b\u00E0i 1\\QLDIEM_DANH.cs",
+              "RelativeDocumentMoniker": "b\u00E0i 1\\QLDIEM_DANH.cs",
+              "ToolTip": "D:\\OOP\\ch\u01B0\u01A1ng 2\\b\u00E0i 1\\QLDIEM_DANH.cs",
+              "RelativeToolTip": "b\u00E0i 1\\QLDIEM_DANH.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwDkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-10T06:23:26.805Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
